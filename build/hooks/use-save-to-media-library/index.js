@@ -2,6 +2,7 @@
  * External dependencies
  */
 import { isBlobURL } from '@wordpress/blob';
+import { store as blockEditorStore } from '@wordpress/block-editor';
 import { useSelect } from '@wordpress/data';
 import { useState } from '@wordpress/element';
 import debugFactory from 'debug';
@@ -13,7 +14,7 @@ const debug = debugFactory('ai-client:save-to-media-library');
  */
 export default function useSaveToMediaLibrary() {
     const [isLoading, setIsLoading] = useState(false);
-    const { getSettings } = useSelect(select => select('core/block-editor'), []);
+    const { getSettings } = useSelect(select => select(blockEditorStore), []);
     const saveToMediaLibrary = (url, name) => {
         // eslint-disable-next-line @typescript-eslint/no-explicit-any
         const settings = getSettings();

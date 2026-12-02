@@ -1,9 +1,10 @@
 /**
  * External dependencies
  */
+import { store as blockEditorStore } from '@wordpress/block-editor';
 import { dispatch } from '@wordpress/data';
 export const showAiAssistantSection = async () => {
-    const { clearSelectedBlock } = dispatch('core/block-editor');
+    const { clearSelectedBlock } = dispatch(blockEditorStore);
     const { enableComplementaryArea } = dispatch('core/interface');
     // Clear any block selection, because selected blocks have precedence on settings sidebar
     clearSelectedBlock();

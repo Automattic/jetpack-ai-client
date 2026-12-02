@@ -1,6 +1,7 @@
 /**
  * External dependencies
  */
+import { store as blockEditorStore } from '@wordpress/block-editor';
 import { serialize } from '@wordpress/blocks';
 import { useSelect } from '@wordpress/data';
 import { store as editorStore } from '@wordpress/editor';
@@ -14,7 +15,7 @@ import { renderMarkdownFromHTML } from '../libs/markdown/index.js';
  */
 const usePostContent = () => {
     const { getBlocks, isEditedPostEmpty } = useSelect(select => {
-        const blockEditorSelect = select('core/block-editor');
+        const blockEditorSelect = select(blockEditorStore);
         const coreEditorSelect = select(editorStore);
         return {
             getBlocks: blockEditorSelect.getBlocks,
