@@ -1,6 +1,6 @@
 {
 	"name": "@automattic/jetpack-ai-client",
-	"version": "0.36.0-alpha",
+	"version": "0.36.0",
 	"private": false,
 	"description": "A JS client for consuming Jetpack AI services",
 	"homepage": "https://github.com/Automattic/jetpack/tree/HEAD/projects/js-packages/ai-client/#readme",
@@ -36,11 +36,11 @@
 		"watch": "tsgo --watch --pretty"
 	},
 	"dependencies": {
-		"@automattic/jetpack-base-styles": "^2.0.2-alpha",
-		"@automattic/jetpack-components": "^8.0.2-alpha",
-		"@automattic/jetpack-connection": "^2.21.2-alpha",
+		"@automattic/jetpack-base-styles": "^2.0.2",
+		"@automattic/jetpack-components": "^8.0.2",
+		"@automattic/jetpack-connection": "^2.21.2",
 		"@automattic/jetpack-script-data": "^0.7.0",
-		"@automattic/jetpack-shared-extension-utils": "^2.1.15-alpha",
+		"@automattic/jetpack-shared-extension-utils": "^2.1.15",
 		"@microsoft/fetch-event-source": "2.0.1",
 		"@types/jest": "30.0.0",
 		"@types/react": "19.3.3",
