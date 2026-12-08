@@ -35,6 +35,9 @@ export declare const LANGUAGE_MAP: {
     ko: {
         label: import("@wordpress/i18n").TransformedText<"Korean">;
     };
+    el: {
+        label: import("@wordpress/i18n").TransformedText<"Greek">;
+    };
 };
 export declare const PROMPT_TONES_MAP: {
     formal: {
