@@ -36,7 +36,7 @@
 		"watch": "tsgo --watch --pretty"
 	},
 	"dependencies": {
-		"@automattic/jetpack-base-styles": "^2.0.2",
+		"@automattic/jetpack-base-styles": "^2.0.3-alpha",
 		"@automattic/jetpack-components": "^10.0.0-alpha",
 		"@automattic/jetpack-connection": "^2.23.0-alpha",
 		"@automattic/jetpack-script-data": "^0.7.1",
