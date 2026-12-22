@@ -1,9 +1,18 @@
 {
 	"name": "automattic/jetpack-ai-client",
 	"description": "A JS client for consuming Jetpack AI services",
-	"type": "library",
 	"license": "GPL-2.0-or-later",
-	"require": {},
+	"type": "library",
+	"minimum-stability": "dev",
+	"prefer-stable": true,
+	"extra": {
+		"changelogger": {
+			"link-template": "https://github.com/Automattic/jetpack-ai-client/compare/v${old}...v${new}"
+		},
+		"mirror-repo": "Automattic/jetpack-ai-client",
+		"npmjs-autopublish": true,
+		"textdomain": "jetpack-ai-client"
+	},
 	"scripts": {
 		"build-development": [
 			"pnpm run build"
@@ -11,21 +20,11 @@
 		"build-production": [
 			"NODE_ENV=production pnpm run build"
 		],
+		"test-js": "pnpm run test",
+		"test-js-coverage": "pnpm run test-coverage",
 		"watch": [
 			"Composer\\Config::disableProcessTimeout",
 			"pnpm run watch"
-		],
-		"test-js": "pnpm run test",
-		"test-js-coverage": "pnpm run test-coverage"
-	},
-	"minimum-stability": "dev",
-	"prefer-stable": true,
-	"extra": {
-		"mirror-repo": "Automattic/jetpack-ai-client",
-		"textdomain": "jetpack-ai-client",
-		"changelogger": {
-			"link-template": "https://github.com/Automattic/jetpack-ai-client/compare/v${old}...v${new}"
-		},
-		"npmjs-autopublish": true
+		]
 	}
 }
