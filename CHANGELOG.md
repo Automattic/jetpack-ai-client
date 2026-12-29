@@ -11,6 +11,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Format request counts with locale-aware number separators.
+- Format the suggested requests limit and image generation cost with locale-aware number separators.
 
 ## [0.37.4] - 2026-12-28
 ### Changed

@@ -1,5 +1,6 @@
 import { Fragment as _Fragment, jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
 import { useAnalytics, PLAN_TYPE_UNLIMITED, usePlanType, } from '@automattic/jetpack-shared-extension-utils';
+import { formatNumber } from '@automattic/number-formatters';
 import { Button } from '@wordpress/components';
 import { useDispatch, useSelect } from '@wordpress/data';
 import { store as editorStore } from '@wordpress/editor';
@@ -261,8 +262,8 @@ export default function FeaturedImage({ busy, disabled, placement, onClose = () 
     const disableAction = disableInput || (!hasContent && !hasPrompt);
     const upgradeDescription = notEnoughRequests
         ? sprintf(
-        // Translators: %d is the cost of generating a featured image.
-        __("Featured image generation costs %d requests per image. You don't have enough requests to generate another image.", 'jetpack-ai-client'), featuredImageCost)
+        // Translators: %s is the formatted cost of generating a featured image.
+        __("Featured image generation costs %s requests per image. You don't have enough requests to generate another image.", 'jetpack-ai-client'), formatNumber(featuredImageCost))
         : null;
     const acceptButton = (_jsx(Button, { onClick: handleAccept, variant: "primary", disabled: !currentImage?.image ||
             currentImage?.generating ||

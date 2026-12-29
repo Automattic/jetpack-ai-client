@@ -92,8 +92,8 @@ const DefaultUpgradePrompt = ({ placement = null, description = null, useLightNu
             return (_jsx(Nudge, { buttonText: __('Contact Us', 'jetpack-ai-client'), description: description || contactUsDescription, className: 'jetpack-ai-upgrade-banner', checkoutUrl: contactHref, visible: true, align: null, title: null, context: null, goToCheckoutPage: handleContactUsClick, target: "_blank" }));
         }
         const upgradeDescription = createInterpolateElement(sprintf(
-        /* Translators: %d: the number of requests allowed */
-        __('You have reached the requests limit for your current plan. <strong>Upgrade now to increase your requests limit to %d.</strong>', 'jetpack-ai-client'), nextTier.limit), {
+        /* Translators: %s: the formatted number of requests allowed */
+        __('You have reached the requests limit for your current plan. <strong>Upgrade now to increase your requests limit to %s.</strong>', 'jetpack-ai-client'), formatNumber(nextTier.limit)), {
             strong: _jsx("strong", {}),
         });
         return (_jsx(Nudge, { buttonText: sprintf(
