@@ -5,6 +5,7 @@ import { jsx as _jsx } from "react/jsx-runtime";
 import getRedirectUrl from '@automattic/jetpack-components/tools/jp-redirect';
 import { useAnalytics, canUserPurchasePlan } from '@automattic/jetpack-shared-extension-utils';
 import { Nudge as StandardNudge } from '@automattic/jetpack-shared-extension-utils/components';
+import { formatNumber } from '@automattic/number-formatters';
 import { Notice } from '@wordpress/components';
 import { createInterpolateElement, useCallback } from '@wordpress/element';
 import { __, sprintf } from '@wordpress/i18n';
@@ -96,8 +97,8 @@ const DefaultUpgradePrompt = ({ placement = null, description = null, useLightNu
             strong: _jsx("strong", {}),
         });
         return (_jsx(Nudge, { buttonText: sprintf(
-            /* Translators: %d: the number of requests */
-            __('Upgrade to %d requests', 'jetpack-ai-client'), nextTier.limit), checkoutUrl: checkoutUrl, className: 'jetpack-ai-upgrade-banner', description: description || upgradeDescription, goToCheckoutPage: handleUpgradeClick, visible: true, align: 'center', title: null, context: null, target: "_blank" }));
+            /* Translators: %s: the formatted number of requests */
+            __('Upgrade to %s requests', 'jetpack-ai-client'), formatNumber(nextTier.limit)), checkoutUrl: checkoutUrl, className: 'jetpack-ai-upgrade-banner', description: description || upgradeDescription, goToCheckoutPage: handleUpgradeClick, visible: true, align: 'center', title: null, context: null, target: "_blank" }));
     }
     return (_jsx(Nudge, { buttonText: __('Upgrade', 'jetpack-ai-client'), checkoutUrl: checkoutUrl, className: 'jetpack-ai-upgrade-banner', description: createInterpolateElement(__('Congratulations on exploring Jetpack AI and reaching the free requests limit! <strong>Upgrade now to keep using it.</strong>', 'jetpack-ai-client'), {
             strong: _jsx("strong", {}),
